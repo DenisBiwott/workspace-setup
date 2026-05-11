@@ -215,6 +215,9 @@ path=(
 
 export PATH
 
+echo "Know Thyself • Surety brings Ruin • Nothing in Excess"
+ZSH_THEME="robbyrussell"
+
 
 # ==============================================================================
 # ZSH COMPLETIONS
